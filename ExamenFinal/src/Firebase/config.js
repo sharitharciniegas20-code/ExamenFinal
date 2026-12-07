@@ -2,12 +2,12 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  apiKey: "AIzaSyDkJFcd17UdAM_8x2DrMyVE2lqdncjk3c8",
+  authDomain: "examenfinal-ebaac.firebaseapp.com",
+  projectId: "examenfinal-ebaac",
+  storageBucket: "examenfinal-ebaac.firebasestorage.app",
+  messagingSenderId: "415306900376",
+  appId: "1:415306900376:web:29c1c5f29cb389a12e01ed",
 };
 
 const app = initializeApp(firebaseConfig);

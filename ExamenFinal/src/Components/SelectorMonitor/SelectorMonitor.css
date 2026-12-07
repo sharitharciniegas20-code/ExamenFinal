@@ -1,0 +1,226 @@
+.selector-card {
+  background: rgba(17, 24, 39, 0.88);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.selector-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.badge-step {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #818cf8;
+  background: rgba(129, 140, 248, 0.14);
+  border: 1px solid rgba(129, 140, 248, 0.35);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.45rem;
+}
+
+.selector-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #f8fafc;
+}
+
+.btn-refresh {
+  background: rgba(51, 65, 85, 0.7);
+  color: #e2e8f0;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  padding: 0.5rem 0.9rem;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-refresh:hover {
+  background: #4f46e5;
+  border-color: #6366f1;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.botones-materias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.15rem;
+}
+
+.btn-materia {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 0.25rem;
+  padding: 1rem;
+  border-radius: 14px;
+  background: rgba(30, 41, 59, 0.75);
+  border: 1.5px solid rgba(148, 163, 184, 0.2);
+  color: #f1f5f9;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.btn-materia:hover {
+  border-color: #818cf8;
+  background: rgba(49, 46, 129, 0.38);
+  transform: translateY(-2px);
+}
+
+.btn-materia.activa {
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.45), rgba(16, 185, 129, 0.22));
+  border-color: #34d399;
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.18);
+}
+
+.materia-titulo {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+.materia-sub {
+  font-size: 0.86rem;
+  color: #cbd5e1;
+}
+
+.materia-salon {
+  margin-top: 0.2rem;
+  font-size: 0.75rem;
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.14);
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+}
+
+.select-alternativo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.select-alternativo label {
+  font-size: 0.82rem;
+  color: #94a3b8;
+}
+
+.select-alternativo select {
+  padding: 0.65rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: #0f172a;
+  color: #f8fafc;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.banner-activa {
+  margin-top: 1.15rem;
+  padding: 0.95rem 1.1rem;
+  border-radius: 14px;
+  background: linear-gradient(90deg, rgba(16, 185, 129, 0.18), rgba(79, 70, 229, 0.18));
+  border: 1px solid rgba(52, 211, 153, 0.4);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.banner-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.banner-info strong {
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.banner-info p {
+  margin: 0.15rem 0 0;
+  font-size: 0.86rem;
+  color: #cbd5e1;
+}
+
+.banner-info span {
+  color: #a7f3d0;
+  font-weight: 600;
+}
+
+.dot-live {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #34d399;
+  box-shadow: 0 0 12px #34d399;
+  flex-shrink: 0;
+}
+
+.btn-limpiar-seleccion {
+  background: rgba(15, 23, 42, 0.75);
+  color: #f8fafc;
+  border: 1px solid rgba(248, 250, 252, 0.25);
+  padding: 0.45rem 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-limpiar-seleccion:hover {
+  background: #ef4444;
+  border-color: #f87171;
+}
+
+.cargando-box {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 1rem;
+  color: #cbd5e1;
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 3px solid rgba(129, 140, 248, 0.25);
+  border-top-color: #818cf8;
+  border-radius: 50%;
+  animation: girar 0.8s linear infinite;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.alerta-error {
+  background: rgba(239, 68, 68, 0.16);
+  border: 1px solid rgba(248, 113, 113, 0.45);
+  color: #fca5a5;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.alerta-vacia {
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(251, 191, 36, 0.4);
+  color: #fde68a;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+}
